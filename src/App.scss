@@ -1,0 +1,72 @@
+.container_white {
+  background-color: white;
+  width: 530px;
+  height: 600px;
+  margin: auto;
+  margin-top: 80px;
+  border-radius: 4px;
+
+  .container_padding {
+    padding: 80px;
+  }
+
+  .container_title {
+    font-size: 30px;
+    font-weight: 700;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: -8px;
+    color: #292929;
+  }
+
+  .container_para {
+    color: #545454;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .input_card {
+    margin-top: 10px;
+  }
+  .input {
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  .line {
+    display: flex;
+    margin-top: 10px;
+    .line_para {
+      color: #4f4f4f;
+      font-size: 15px;
+    }
+  }
+
+  .social-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    .social-img {
+      width: 100px;
+      height: 61px;
+      background-color: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 6px;
+      margin-left: 10px;
+    }
+  }
+
+  .card_button {
+    width: 100%;
+
+    Button {
+      width: 100%;
+      margin-top: 14px;
+      padding: 10px;
+    }
+  }
+}
